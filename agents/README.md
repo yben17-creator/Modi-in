@@ -10,4 +10,6 @@ until stage 4 is approved. Runs use the user's Claude subscription only — no C
 |---|---|---|
 | `auditor.md` | Auditor (fundamental) | `auditor` + `meta` |
 | `maestro.md` | Maestro (coordinator) | the Auditor finding + `delta.gap`, `delta.valuation`, `evidence`, `nextReport`, `missing` |
+| `macro.md` | Macro (once per run, web search) | world events for tech + each company's own disclosed exposure |
+| `methodologist.md` | Methodologist — separate monthly run | REGISTRY, reports, audits, paper results; proposes fixes and experiments |
 | `RUN.md` | the procedure a Maestro run follows (manual now; nightly only after the user approves) | — |
