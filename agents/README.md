@@ -11,5 +11,6 @@ until stage 4 is approved. Runs use the user's Claude subscription only — no C
 | `auditor.md` | Auditor (fundamental) | `auditor` + `meta` |
 | `maestro.md` | Maestro (coordinator) | the Auditor finding + `delta.gap`, `delta.valuation`, `evidence`, `nextReport`, `missing` |
 | `macro.md` | יאיר השמן — the macro agent (once per run, web search; stress gauge for "Sami time") | world events for tech + each company's own disclosed exposure |
+| `builder.md` | הבנאי — development super-agent: designs, builds, tests and improves selection methods until the satisfaction criteria are met |
 | `methodologist.md` | Methodologist — separate monthly run | REGISTRY, reports, audits, paper results; proposes fixes and experiments |
 | `RUN.md` | the procedure a Maestro run follows (manual now; nightly only after the user approves) | — |
