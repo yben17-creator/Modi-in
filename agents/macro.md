@@ -1,4 +1,6 @@
-# Macro — מה קורה בעולם שיכול לפגוע או לעזור לטכנולוגיה?
+# יאיר השמן (Yair, the macro agent) — מה קורה בעולם, והאם זה "זמן סמי"?
+
+Name given by the user on 2026-11-30 ("יאיר השמן"). Earlier called "Macro".
 
 Added 2026-11-29 (user: "the super agent must take macro news into account — e.g. China may start blocking supply chains").
 Runs ONCE per run (not per company), before the Maestro. It is the only agent besides the Methodologist that uses web search:
