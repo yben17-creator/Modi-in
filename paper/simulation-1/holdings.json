@@ -1,0 +1,236 @@
+{
+ "name": "Simulation 1 / סימולציה 1",
+ "model": "Noa v1, sector-neutral (R2A), quarterly",
+ "opened": "2026-12-02",
+ "price_date": "2026-11-27",
+ "rule": "paper only, no real money; bought at close of price_date +0.1% spread, $6 fee per buy, whole shares; review every 3 months (next: 2027-03-01); no changes in between",
+ "account_10k": {
+  "capital": 10000,
+  "positions": [
+   {
+    "ticker": "CART",
+    "sector": "industrials",
+    "price": 57.6,
+    "shares": 17,
+    "cost": 986.18
+   },
+   {
+    "ticker": "EXEL",
+    "sector": "healthcare",
+    "price": 67.61,
+    "shares": 14,
+    "cost": 953.49
+   },
+   {
+    "ticker": "BOX",
+    "sector": "tech",
+    "price": 46.78,
+    "shares": 21,
+    "cost": 989.36
+   },
+   {
+    "ticker": "ANF",
+    "sector": "discretionary",
+    "price": 184.43,
+    "shares": 5,
+    "cost": 929.07
+   },
+   {
+    "ticker": "TREX",
+    "sector": "materials",
+    "price": 54.58,
+    "shares": 18,
+    "cost": 989.42
+   },
+   {
+    "ticker": "APA",
+    "sector": "energy",
+    "price": 46.1,
+    "shares": 21,
+    "cost": 975.07
+   },
+   {
+    "ticker": "DLTR",
+    "sector": "staples",
+    "price": 148.53,
+    "shares": 6,
+    "cost": 898.07
+   },
+   {
+    "ticker": "LNG",
+    "sector": "utilities",
+    "price": 305.04,
+    "shares": 3,
+    "cost": 922.04
+   },
+   {
+    "ticker": "CALX",
+    "sector": "communication",
+    "price": 34.13,
+    "shares": 29,
+    "cost": 996.76
+   },
+   {
+    "ticker": "HWKN",
+    "sector": "other",
+    "price": 157.11,
+    "shares": 6,
+    "cost": 949.6
+   }
+  ],
+  "cash_left": 410.94
+ },
+ "account_50k": {
+  "capital": 50000,
+  "positions": [
+   {
+    "ticker": "CART",
+    "sector": "industrials",
+    "price": 57.6,
+    "shares": 43,
+    "cost": 2485.28
+   },
+   {
+    "ticker": "EXEL",
+    "sector": "healthcare",
+    "price": 67.61,
+    "shares": 36,
+    "cost": 2442.39
+   },
+   {
+    "ticker": "BOX",
+    "sector": "tech",
+    "price": 46.78,
+    "shares": 53,
+    "cost": 2487.82
+   },
+   {
+    "ticker": "ANF",
+    "sector": "discretionary",
+    "price": 184.43,
+    "shares": 13,
+    "cost": 2405.99
+   },
+   {
+    "ticker": "TREX",
+    "sector": "materials",
+    "price": 54.58,
+    "shares": 45,
+    "cost": 2464.56
+   },
+   {
+    "ticker": "APA",
+    "sector": "energy",
+    "price": 46.1,
+    "shares": 54,
+    "cost": 2497.89
+   },
+   {
+    "ticker": "DLTR",
+    "sector": "staples",
+    "price": 148.53,
+    "shares": 16,
+    "cost": 2384.86
+   },
+   {
+    "ticker": "LNG",
+    "sector": "utilities",
+    "price": 305.04,
+    "shares": 8,
+    "cost": 2448.76
+   },
+   {
+    "ticker": "CALX",
+    "sector": "communication",
+    "price": 34.13,
+    "shares": 73,
+    "cost": 2499.98
+   },
+   {
+    "ticker": "HWKN",
+    "sector": "other",
+    "price": 157.11,
+    "shares": 15,
+    "cost": 2365.01
+   },
+   {
+    "ticker": "FTDR",
+    "sector": "industrials",
+    "price": 93.83,
+    "shares": 26,
+    "cost": 2448.02
+   },
+   {
+    "ticker": "TENB",
+    "sector": "tech",
+    "price": 47.21,
+    "shares": 52,
+    "cost": 2463.37
+   },
+   {
+    "ticker": "PGNY",
+    "sector": "healthcare",
+    "price": 36.41,
+    "shares": 68,
+    "cost": 2484.36
+   },
+   {
+    "ticker": "EAT",
+    "sector": "discretionary",
+    "price": 210.24,
+    "shares": 11,
+    "cost": 2320.95
+   },
+   {
+    "ticker": "CROX",
+    "sector": "industrials",
+    "price": 162.02,
+    "shares": 15,
+    "cost": 2438.73
+   },
+   {
+    "ticker": "MANH",
+    "sector": "tech",
+    "price": 253.36,
+    "shares": 9,
+    "cost": 2288.52
+   },
+   {
+    "ticker": "TGTX",
+    "sector": "healthcare",
+    "price": 69.46,
+    "shares": 35,
+    "cost": 2439.53
+   },
+   {
+    "ticker": "MIDD",
+    "sector": "industrials",
+    "price": 136.21,
+    "shares": 18,
+    "cost": 2460.23
+   },
+   {
+    "ticker": "CF",
+    "sector": "materials",
+    "price": 119.5,
+    "shares": 20,
+    "cost": 2398.39
+   },
+   {
+    "ticker": "YUM",
+    "sector": "discretionary",
+    "price": 166.97,
+    "shares": 14,
+    "cost": 2345.92
+   }
+  ],
+  "cash_left": 1429.45
+ },
+ "benchmark": {
+  "ticker": "SPY",
+  "price": 728.32,
+  "price_date": "2026-11-27",
+  "shares_10k": 13,
+  "shares_50k": 68
+ }
+}
