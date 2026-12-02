@@ -6,65 +6,90 @@
  "rule": "paper only, no real money; bought at close of price_date +0.1% spread, $6 fee per buy, whole shares; review every 3 months (next: 2027-03-01); no changes in between",
  "account_10k": {
   "capital": 10000,
+  "rule": "Noa 10k rule (user, 2026-12-02): buy only score >= 80, at most 10 stocks (highest first), equal weight; if none -> SPY",
   "positions": [
    {
     "ticker": "CART",
     "sector": "industrials",
+    "score": 86.2,
     "price": 57.6,
-    "shares": 21,
-    "cost": 1216.81
+    "shares": 17,
+    "cost": 986.18
+   },
+   {
+    "ticker": "FTDR",
+    "sector": "industrials",
+    "score": 86.2,
+    "price": 93.83,
+    "shares": 10,
+    "cost": 945.24
    },
    {
     "ticker": "EXEL",
     "sector": "healthcare",
+    "score": 85.5,
     "price": 67.61,
-    "shares": 18,
-    "cost": 1224.2
+    "shares": 14,
+    "cost": 953.49
    },
    {
     "ticker": "BOX",
     "sector": "tech",
+    "score": 84.4,
     "price": 46.78,
-    "shares": 26,
-    "cost": 1223.5
+    "shares": 21,
+    "cost": 989.36
    },
    {
     "ticker": "ANF",
     "sector": "discretionary",
+    "score": 84.3,
     "price": 184.43,
+    "shares": 5,
+    "cost": 929.07
+   },
+   {
+    "ticker": "CROX",
+    "sector": "industrials",
+    "score": 83.4,
+    "price": 162.02,
     "shares": 6,
-    "cost": 1113.69
+    "cost": 979.09
    },
    {
-    "ticker": "TREX",
-    "sector": "materials",
-    "price": 54.58,
-    "shares": 22,
-    "cost": 1207.96
+    "ticker": "TENB",
+    "sector": "tech",
+    "score": 82.8,
+    "price": 47.21,
+    "shares": 21,
+    "cost": 998.4
    },
    {
-    "ticker": "APA",
-    "sector": "energy",
-    "price": 46.1,
-    "shares": 26,
-    "cost": 1205.8
+    "ticker": "MIDD",
+    "sector": "industrials",
+    "score": 82.6,
+    "price": 136.21,
+    "shares": 7,
+    "cost": 960.42
    },
    {
-    "ticker": "DLTR",
-    "sector": "staples",
-    "price": 148.53,
-    "shares": 8,
-    "cost": 1195.43
+    "ticker": "MANH",
+    "sector": "tech",
+    "score": 82.0,
+    "price": 253.36,
+    "shares": 3,
+    "cost": 766.84
    },
    {
-    "ticker": "LNG",
-    "sector": "utilities",
-    "price": 305.04,
-    "shares": 4,
-    "cost": 1227.38
+    "ticker": "PGNY",
+    "sector": "healthcare",
+    "score": 81.6,
+    "price": 36.41,
+    "shares": 27,
+    "cost": 990.05
    }
   ],
-  "cash_left": 385.24
+  "cash_left": 501.85
  },
  "account_50k": {
   "capital": 50000,
@@ -205,5 +230,5 @@
   "shares_10k": 13,
   "shares_50k": 68
  },
- "note": "user removed CALX and HWKN (low-score sector fillers) on 2026-12-02; money spread equally over the rest"
+ "note": "user removed CALX and HWKN (low-score sector fillers) on 2026-12-02; money spread equally over the rest; 2026-12-02 22:39 user set the $10k rule \"80 with cap\" -> 10k account rebuilt from the 10 highest of the 13 stocks scoring >= 80"
 }
