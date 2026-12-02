@@ -13,83 +13,84 @@
     "sector": "industrials",
     "score": 86.2,
     "price": 57.6,
-    "shares": 17,
-    "cost": 986.18
+    "shares": 17.2397,
+    "cost": 1000.0
    },
    {
     "ticker": "FTDR",
     "sector": "industrials",
     "score": 86.2,
     "price": 93.83,
-    "shares": 10,
-    "cost": 945.24
+    "shares": 10.583,
+    "cost": 1000.0
    },
    {
     "ticker": "EXEL",
     "sector": "healthcare",
     "score": 85.5,
     "price": 67.61,
-    "shares": 14,
-    "cost": 953.49
+    "shares": 14.6873,
+    "cost": 1000.0
    },
    {
     "ticker": "BOX",
     "sector": "tech",
     "score": 84.4,
     "price": 46.78,
-    "shares": 21,
-    "cost": 989.36
+    "shares": 21.2272,
+    "cost": 1000.0
    },
    {
     "ticker": "ANF",
     "sector": "discretionary",
     "score": 84.3,
     "price": 184.43,
-    "shares": 5,
-    "cost": 929.07
+    "shares": 5.3842,
+    "cost": 1000.0
    },
    {
     "ticker": "CROX",
     "sector": "industrials",
     "score": 83.4,
     "price": 162.02,
-    "shares": 6,
-    "cost": 979.09
+    "shares": 6.1289,
+    "cost": 1000.0
    },
    {
     "ticker": "TENB",
     "sector": "tech",
     "score": 82.8,
     "price": 47.21,
-    "shares": 21,
-    "cost": 998.4
+    "shares": 21.0338,
+    "cost": 1000.0
    },
    {
     "ticker": "MIDD",
     "sector": "industrials",
     "score": 82.6,
     "price": 136.21,
-    "shares": 7,
-    "cost": 960.42
+    "shares": 7.2903,
+    "cost": 1000.0
    },
    {
     "ticker": "MANH",
     "sector": "tech",
     "score": 82.0,
     "price": 253.36,
-    "shares": 3,
-    "cost": 766.84
+    "shares": 3.9194,
+    "cost": 1000.01
    },
    {
     "ticker": "PGNY",
     "sector": "healthcare",
     "score": 81.6,
     "price": 36.41,
-    "shares": 27,
-    "cost": 990.05
+    "shares": 27.2729,
+    "cost": 1000.0
    }
   ],
-  "cash_left": 501.85
+  "cash_left": -0.01,
+  "fractional": true
  },
  "account_50k": {
   "capital": 50000,
@@ -98,137 +99,138 @@
     "ticker": "CART",
     "sector": "industrials",
     "price": 57.6,
-    "shares": 48,
-    "cost": 2773.56
+    "shares": 48.0731,
+    "cost": 2777.78
    },
    {
     "ticker": "EXEL",
     "sector": "healthcare",
     "price": 67.61,
-    "shares": 40,
-    "cost": 2713.1
+    "shares": 40.9556,
+    "cost": 2777.78
    },
    {
     "ticker": "BOX",
     "sector": "tech",
     "price": 46.78,
-    "shares": 59,
-    "cost": 2768.78
+    "shares": 59.1921,
+    "cost": 2777.78
    },
    {
     "ticker": "ANF",
     "sector": "discretionary",
     "price": 184.43,
-    "shares": 15,
-    "cost": 2775.22
+    "shares": 15.0139,
+    "cost": 2777.78
    },
    {
     "ticker": "TREX",
     "sector": "materials",
     "price": 54.58,
-    "shares": 50,
-    "cost": 2737.73
+    "shares": 50.733,
+    "cost": 2777.78
    },
    {
     "ticker": "APA",
     "sector": "energy",
     "price": 46.1,
-    "shares": 60,
-    "cost": 2774.77
+    "shares": 60.0653,
+    "cost": 2777.78
    },
    {
     "ticker": "DLTR",
     "sector": "staples",
     "price": 148.53,
-    "shares": 18,
-    "cost": 2682.21
+    "shares": 18.6428,
+    "cost": 2777.78
    },
    {
     "ticker": "LNG",
     "sector": "utilities",
     "price": 305.04,
-    "shares": 9,
-    "cost": 2754.11
+    "shares": 9.0775,
+    "cost": 2777.77
    },
    {
     "ticker": "FTDR",
     "sector": "industrials",
     "price": 93.83,
-    "shares": 29,
-    "cost": 2729.79
+    "shares": 29.5109,
+    "cost": 2777.78
    },
    {
     "ticker": "TENB",
     "sector": "tech",
     "price": 47.21,
-    "shares": 58,
-    "cost": 2746.92
+    "shares": 58.653,
+    "cost": 2777.78
    },
    {
     "ticker": "PGNY",
     "sector": "healthcare",
     "price": 36.41,
-    "shares": 76,
-    "cost": 2775.93
+    "shares": 76.0508,
+    "cost": 2777.78
    },
    {
     "ticker": "EAT",
     "sector": "discretionary",
     "price": 210.24,
-    "shares": 13,
-    "cost": 2741.85
+    "shares": 13.1707,
+    "cost": 2777.78
    },
    {
     "ticker": "CROX",
     "sector": "industrials",
     "price": 162.02,
-    "shares": 17,
-    "cost": 2763.09
+    "shares": 17.0905,
+    "cost": 2777.77
    },
    {
     "ticker": "MANH",
     "sector": "tech",
     "price": 253.36,
-    "shares": 10,
-    "cost": 2542.13
+    "shares": 10.9291,
+    "cost": 2777.77
    },
    {
     "ticker": "TGTX",
     "sector": "healthcare",
     "price": 69.46,
-    "shares": 39,
-    "cost": 2717.65
+    "shares": 39.8648,
+    "cost": 2777.78
    },
    {
     "ticker": "MIDD",
     "sector": "industrials",
     "price": 136.21,
-    "shares": 20,
-    "cost": 2732.92
+    "shares": 20.329,
+    "cost": 2777.78
    },
    {
     "ticker": "CF",
     "sector": "materials",
     "price": 119.5,
-    "shares": 23,
-    "cost": 2757.25
+    "shares": 23.1716,
+    "cost": 2777.78
    },
    {
     "ticker": "YUM",
     "sector": "discretionary",
     "price": 166.97,
-    "shares": 16,
-    "cost": 2680.19
+    "shares": 16.5839,
+    "cost": 2777.78
    }
   ],
-  "cash_left": 832.79
+  "cash_left": -0.01,
+  "fractional": true
  },
  "benchmark": {
   "ticker": "SPY",
   "price": 728.32,
   "price_date": "2026-11-27",
-  "shares_10k": 13,
-  "shares_50k": 68
+  "shares_10k": 13.7083,
+  "shares_50k": 68.5743
  },
- "note": "user removed CALX and HWKN (low-score sector fillers) on 2026-12-02; money spread equally over the rest; 2026-12-02 22:39 user set the $10k rule \"80 with cap\" -> 10k account rebuilt from the 10 highest of the 13 stocks scoring >= 80"
+ "note": "user removed CALX and HWKN (low-score sector fillers) on 2026-12-02; money spread equally over the rest; 2026-12-02 22:39 user set the $10k rule \"80 with cap\" -> 10k account rebuilt from the 10 highest of the 13 stocks scoring >= 80; 2026-12-02 22:41 user: buy fractional shares -> all accounts and the SPY benchmark use fractional shares, full amount invested"
 }
