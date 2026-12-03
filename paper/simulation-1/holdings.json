@@ -6,90 +6,82 @@
  "rule": "paper only, no real money; bought at close of price_date +0.1% spread, $6 fee per buy, whole shares; review every 3 months (next: 2027-03-01); no changes in between",
  "account_10k": {
   "capital": 10000,
-  "rule": "Noa 10k rule (user, 2026-12-02): buy only score >= 80, at most 10 stocks (highest first), equal weight; if none -> SPY",
+  "rule": "Noa 10k rule (user, 2026-12-02): buy only score >= 80, at most 10 stocks (highest first), equal weight; if none -> SPY; + Little Sami (health>=45, risk<=70, no disqualify; latest report July 2026): failing names dropped, money spread over the rest -> CROX dropped (health 39)",
   "positions": [
    {
     "ticker": "CART",
     "sector": "industrials",
     "score": 86.2,
     "price": 57.6,
-    "shares": 17.2397,
-    "cost": 1000.0
+    "shares": 19.1668,
+    "cost": 1111.11
    },
    {
     "ticker": "FTDR",
     "sector": "industrials",
     "score": 86.2,
     "price": 93.83,
-    "shares": 10.583,
-    "cost": 1000.0
+    "shares": 11.766,
+    "cost": 1111.11
    },
    {
     "ticker": "EXEL",
     "sector": "healthcare",
     "score": 85.5,
     "price": 67.61,
-    "shares": 14.6873,
-    "cost": 1000.0
+    "shares": 16.3291,
+    "cost": 1111.11
    },
    {
     "ticker": "BOX",
     "sector": "tech",
     "score": 84.4,
     "price": 46.78,
-    "shares": 21.2272,
-    "cost": 1000.0
+    "shares": 23.6,
+    "cost": 1111.11
    },
    {
     "ticker": "ANF",
     "sector": "discretionary",
     "score": 84.3,
     "price": 184.43,
-    "shares": 5.3842,
-    "cost": 1000.0
-   },
-   {
-    "ticker": "CROX",
-    "sector": "industrials",
-    "score": 83.4,
-    "price": 162.02,
-    "shares": 6.1289,
-    "cost": 1000.0
+    "shares": 5.986,
+    "cost": 1111.1
    },
    {
     "ticker": "TENB",
     "sector": "tech",
     "score": 82.8,
     "price": 47.21,
-    "shares": 21.0338,
-    "cost": 1000.0
+    "shares": 23.385,
+    "cost": 1111.11
    },
    {
     "ticker": "MIDD",
     "sector": "industrials",
     "score": 82.6,
     "price": 136.21,
-    "shares": 7.2903,
-    "cost": 1000.0
+    "shares": 8.1052,
+    "cost": 1111.11
    },
    {
     "ticker": "MANH",
     "sector": "tech",
     "score": 82.0,
     "price": 253.36,
-    "shares": 3.9194,
-    "cost": 1000.01
+    "shares": 4.3575,
+    "cost": 1111.12
    },
    {
     "ticker": "PGNY",
     "sector": "healthcare",
     "score": 81.6,
     "price": 36.41,
-    "shares": 27.2729,
-    "cost": 1000.0
+    "shares": 30.3215,
+    "cost": 1111.11
    }
   ],
-  "cash_left": -0.01,
+  "cash_left": 0.01,
   "fractional": true
  },
  "account_50k": {
@@ -232,5 +224,5 @@
   "shares_10k": 13.7083,
   "shares_50k": 68.5743
  },
- "note": "user removed CALX and HWKN (low-score sector fillers) on 2026-12-02; money spread equally over the rest; 2026-12-02 22:39 user set the $10k rule \"80 with cap\" -> 10k account rebuilt from the 10 highest of the 13 stocks scoring >= 80; 2026-12-02 22:41 user: buy fractional shares -> all accounts and the SPY benchmark use fractional shares, full amount invested"
+ "note": "user removed CALX and HWKN (low-score sector fillers) on 2026-12-02; money spread equally over the rest; 2026-12-02 22:39 user set the $10k rule \"80 with cap\" -> 10k account rebuilt from the 10 highest of the 13 stocks scoring >= 80; 2026-12-02 22:41 user: buy fractional shares -> all accounts and the SPY benchmark use fractional shares, full amount invested; 2026-12-03 08:00 user confirmed Little Sami is part of the $10k rule -> CROX removed, 9 stocks"
 }
